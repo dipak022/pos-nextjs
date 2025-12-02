@@ -1,0 +1,59 @@
+/* Card hover effect */
+.dashboard-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Quick Actions hover */
+.quick-action {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.quick-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table styling */
+.dashboard-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+.dashboard-table td {
+  font-size: 0.875rem;
+  color: #111827;
+}
+.dashboard-table tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Offer badges */
+.offer-badge {
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+
+/* Alerts */
+.dashboard-alert {
+  border-left-width: 4px;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+.dashboard-alert.warning {
+  border-color: #f59e0b;
+  background-color: #fffbeb;
+  color: #92400e;
+}
+.dashboard-alert.error {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+  color: #991b1b;
+}

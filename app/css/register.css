@@ -1,0 +1,54 @@
+/* Page center */
+.register-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f8ff;
+    padding: 20px;
+}
+
+/* Box container */
+.register-box {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Title */
+.register-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+/* Form spacing */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Footer */
+.register-footer {
+    text-align: center;
+    margin-top: 18px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Link */
+.login-link {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,66 @@
+/* Full page center */
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f8ff;
+    padding: 20px;
+}
+
+/* Main box */
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 35px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Title */
+.login-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+/* Form spacing */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Footer text */
+.login-footer {
+    text-align: center;
+    margin-top: 18px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Footer link */
+.signup-link {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+/* Demo user box */
+.demo-box {
+    margin-top: 18px;
+    background: #e8f0ff;
+    padding: 12px 14px;
+    border-radius: 6px;
+    border-left: 3px solid #2563eb;
+    font-size: 14px;
+    color: #1e3a8a;
+    line-height: 1.5;
+}
